@@ -26,7 +26,7 @@
 		"@repo/errors": "workspace:*",
 		"@repo/types": "workspace:*",
 		"@neondatabase/serverless": "^1.0.2",
-		"drizzle-orm": "0.44.7"
+		"drizzle-orm": "0.45.0"
 	},
 	"devDependencies": {
 		"@types/node": "^20.11.0",
