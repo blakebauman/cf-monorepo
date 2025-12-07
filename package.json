@@ -46,14 +46,14 @@
 		"prepare": "lefthook install"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.3.7",
-		"@changesets/cli": "^2.27.0",
-		"@cloudflare/vitest-pool-workers": "^0.10.11",
+		"@biomejs/biome": "^2.3.8",
+		"@changesets/cli": "^2.29.8",
+		"@cloudflare/vitest-pool-workers": "^0.10.14",
 		"@types/node": "^20.11.0",
 		"@vitest/coverage-v8": "^3.2.4",
-		"lefthook": "^2.0.4",
+		"lefthook": "^2.0.8",
 		"syncpack": "^13.0.4",
-		"turbo": "^2.0.0",
+		"turbo": "^2.6.3",
 		"typescript": "^5.3.3",
 		"vitest": "^3.2.4"
 	},
